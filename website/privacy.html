@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy notice</title>
+  <meta name="description" content="What LORE CLUB stores, why, who processes it, and how to export or delete it.">
+  <link rel="canonical" href="https://lore-club.vercel.app/privacy.html">
+  <meta name="theme-color" content="#0d0b1a">
+  <link rel="icon" href="/icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="LORE CLUB home">
+      <img src="/icons/icon-192.png" width="32" height="32" alt="">
+      <span>LORE CLUB</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#how">How a round works</a>
+      <a href="/#faq">Questions</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="doc">
+      <h1>Privacy notice</h1>
+      <p class="updated">Last updated 25 December 2026.</p>
+
+      <p>
+        This notice explains what LORE CLUB stores when you use the game, why it is stored, and what you can do
+        about it. It describes the software as it is built in the public repository. If the software changes in a way
+        that affects your data, this page changes with it.
+      </p>
+
+      <h2>What we store</h2>
+      <ul>
+        <li><strong>Account:</strong> your email address and a password hash. Sign-in is handled by Supabase Auth.</li>
+        <li><strong>Profile:</strong> your username, display name, chosen avatar, and the time you finished onboarding.</li>
+        <li><strong>Preferences:</strong> theme, sound, reduced motion, and a time capsule opt-in setting.</li>
+        <li><strong>Clubs:</strong> club names, memberships, and invite links. Invite links are stored only as hashes, so the
+          database cannot reproduce a working link.</li>
+        <li><strong>Games:</strong> prompts shown to you, your answers, your guesses, your votes, round scores, and achievements.</li>
+        <li><strong>Sign-in session:</strong> cookies that keep you signed in.</li>
+      </ul>
+
+      <h2>Why we store it</h2>
+      <p>
+        Everything above is needed to run the game: to sign you in, show your club and its leaderboard, score rounds,
+        keep the archive, and remember your settings. Answers and guesses stay hidden from other players until the reveal.
+      </p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>No advertising, and no advertising networks.</li>
+        <li>No analytics or third-party tracking scripts in the website or the app.</li>
+        <li>No AI services receive your answers. Prompts are a fixed list stored in the repository.</li>
+      </ul>
+
+      <h2>Who processes your data</h2>
+      <ul>
+        <li><strong>Supabase</strong> hosts the database and sign-in. The project is in the ap-south-1 (Mumbai) region.</li>
+        <li><strong>Vercel</strong> hosts the website and the app. Hosting providers keep standard server logs, such as IP
+          addresses and request times, for security and reliability.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li><strong>Export:</strong> Settings produces a copy of the data stored about your account.</li>
+        <li><strong>Delete:</strong> Settings deletes your account after you type DELETE to confirm. Before this works, you need to
+          leave any game in progress and hand over ownership of any club that has other members.</li>
+      </ul>
+
+      <h2>What deletion removes</h2>
+      <p>
+        Deleting your account removes your sign-in, your profile, your memberships, your own guesses, votes and scores, and
+        any guesses other players made about you. It also deletes any clubs you own. Answers you wrote in revealed rounds
+        stay in the archive so that other players keep their rounds, but they are no longer linked to you and show the
+        author as "Former member". Other players' answers and scores are not changed.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this notice can be raised as an issue on the public repository at
+        <a href="https://github.com/teaphile/game/issues">github.com/teaphile/game</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>LORE CLUB is released under the MIT licence.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/teaphile/game">GitHub</a>
+      <a href="/">Home</a>
+    </nav>
+  </footer>
+</body>
+</html>

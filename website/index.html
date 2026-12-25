@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LORE CLUB: a party game for your friend group</title>
+  <meta name="description" content="LORE CLUB is a party game for 3 to 8 friends. Everyone answers the same prompt, then the table guesses who wrote each answer. Free, with no ads and no AI-written questions.">
+  <link rel="canonical" href="https://lore-club.vercel.app/">
+  <meta name="theme-color" content="#0d0b1a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LORE CLUB">
+  <meta property="og:title" content="LORE CLUB: a party game for your friend group">
+  <meta property="og:description" content="Write one line. Then guess who wrote the others. 3 to 8 players, 120 prompts, no ads.">
+  <meta property="og:url" content="https://lore-club.vercel.app/">
+  <meta property="og:image" content="https://lore-club.vercel.app/icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="LORE CLUB home">
+      <img src="/icons/icon-192.png" width="32" height="32" alt="">
+      <span>LORE CLUB</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#how">How a round works</a>
+      <a href="#scoring">Scoring</a>
+      <a href="#faq">Questions</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Party game for 3 to 8 people</p>
+        <h1>Write one line. Then guess who wrote the others.</h1>
+        <p class="lede">
+          Everyone answers the same prompt in 180 characters or less. The answers are shuffled and
+          anonymous, so the table has to work out who wrote what. Points go to sharp guessers, to
+          people who fool the table, and to the funniest answer of the round.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/teaphile/game">View the source</a>
+          <a class="button ghost" href="#how">See a round</a>
+        </div>
+        <p class="note">The hosted game is still being set up. The source is public under the MIT licence.</p>
+      </div>
+
+      <figure class="sample" aria-label="Example of a round, with three anonymous answers">
+        <div class="sample-top">
+          <span class="chip">Round 2 of 5</span>
+          <span class="chip muted">Guessing</span>
+        </div>
+        <p class="sample-prompt">What would be the title of your autobiography if it had to be exactly five words long?</p>
+        <ol class="sample-answers">
+          <li>
+            <span class="label">Answer A</span>
+            <span class="text">Mostly asleep until noon</span>
+            <span class="guess">Your guess: Meera</span>
+          </li>
+          <li>
+            <span class="label">Answer B</span>
+            <span class="text">Accidentally right, again</span>
+            <span class="guess">Your guess: Dev</span>
+          </li>
+          <li>
+            <span class="label">Answer C</span>
+            <span class="text">Please hold, dinner is loading</span>
+            <span class="guess pending">Not guessed yet</span>
+          </li>
+        </ol>
+        <figcaption>An example round with invented answers.</figcaption>
+      </figure>
+    </section>
+
+    <section id="how" class="block">
+      <div class="section-head">
+        <p class="eyebrow">How a round works</p>
+        <h2>Four phases, one prompt at a time</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Answer</h3>
+          <p>Everyone gets the same prompt and writes a reply of up to 180 characters. Nobody sees the others' answers yet.</p>
+        </li>
+        <li>
+          <h3>Guess</h3>
+          <p>The answers are shown without names. Each player guesses which person wrote each one. Guesses stay hidden until the reveal.</p>
+        </li>
+        <li>
+          <h3>Vote</h3>
+          <p>Everyone votes once for the funniest answer. You cannot vote for your own.</p>
+        </li>
+        <li>
+          <h3>Reveal</h3>
+          <p>Names appear, points are counted, and the round is saved to the club's archive.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="scoring" class="block split">
+      <div>
+        <p class="eyebrow">Scoring</p>
+        <h2>Points for detecting, fooling and being funny</h2>
+        <p>
+          The database scores each round once, when it ends. The rules are fixed, so nobody can
+          argue the table into a different result.
+        </p>
+      </div>
+      <table class="scores">
+        <caption class="sr-only">Points awarded in each round</caption>
+        <thead>
+          <tr><th scope="col">Action</th><th scope="col">Points</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Each correct guess</td><td>+2</td></tr>
+          <tr><td>Every guess right (perfect detective)</td><td>+2</td></tr>
+          <tr><td>Each wrong guess on your answer</td><td>+1</td></tr>
+          <tr><td>Nobody guessed your answer correctly</td><td>+2</td></tr>
+          <tr><td>Most votes for the funniest answer</td><td>+2, or +1 if tied</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="block split">
+      <div>
+        <p class="eyebrow">Clubs and modes</p>
+        <h2>Play with the same people over time</h2>
+        <p>
+          A club keeps a leaderboard, a short personality summary for each member, and the LORE Vault,
+          a searchable archive of revealed answers. Clubs hold up to 30 members. A game holds up to 8 players.
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt>Classic</dt><dd>3, 5 or 7 rounds, normal timers</dd></div>
+        <div><dt>Blitz</dt><dd>3 rounds, shorter timers</dd></div>
+        <div><dt>Prompts</dt><dd>120 in total: 60 in English, 60 in Hinglish</dd></div>
+        <div><dt>Answer length</dt><dd>180 characters</dd></div>
+      </dl>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <p class="eyebrow">About the prompts</p>
+        <h2>A fixed list, not generated during play</h2>
+      </div>
+      <p class="wide">
+        Every prompt is stored in the project's repository, so you can read all of them before you play.
+        Nothing is generated while a game is running, and no AI service is called. The list changes only
+        through a reviewed change to the repository.
+      </p>
+    </section>
+
+    <section id="faq" class="block">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you invite anyone</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>Yes. You sign in with an email address and a password. Your display name is what other players see.</p>
+        </details>
+        <details>
+          <summary>Who can read my answers?</summary>
+          <p>During a round, only players in that game see the answers, and they see them without names. Names and guesses appear at the reveal. After that, the round goes into the club's archive, where club members can search it.</p>
+        </details>
+        <details>
+          <summary>Does it cost anything?</summary>
+          <p>No. The game runs on free tiers of hosting and database services. It has no ads and no paid features.</p>
+        </details>
+        <details>
+          <summary>Does it work on a phone?</summary>
+          <p>It is built for phones first. You can add it to your home screen. A live game needs a connection, so an offline page appears if you lose signal.</p>
+        </details>
+        <details>
+          <summary>Can I delete my data?</summary>
+          <p>Yes. Settings has an option to export everything stored about you and an option to delete your account. Read the <a href="/privacy.html">privacy notice</a> for the full list.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2>Ready when your group is</h2>
+      <p>Read the code, check how the rules work, or open an issue with an idea.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/teaphile/game">Open the repository</a>
+        <a class="button ghost" href="/privacy.html">Privacy notice</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>LORE CLUB is released under the MIT licence.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/teaphile/game">GitHub</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>
