@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0d0b1a;
+  --color-panel: #17132b;
+  --color-line: #2c2650;
+  --color-violet: #8b5cf6;
+  --color-lime: #b5f36b;
+  --color-ember: #ff7a59;
+  --color-sky: #5bc8ff;
+}
+
+html {
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% -10%, #2d1b69 0%, transparent 60%), var(--color-ink);
+  color: #f4f1ff;
+  min-height: 100dvh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
