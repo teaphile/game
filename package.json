@@ -1,0 +1,47 @@
+{
+  "name": "lore-club",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LORE CLUB — a private, persistent, multiplayer social party game.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 3000",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0 --port 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:db": "node --test tests/db/*.test.mjs",
+    "test:all": "npm run lint && npm run typecheck && npm test && npm run test:db && npm run build",
+    "prompts:build": "node scripts/build-prompts.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "embedded-postgres": "^17.12.0-beta.19",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "pg": "^8.23.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

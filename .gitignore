@@ -1,0 +1,35 @@
+# dependencies & build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+dist/
+
+# environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# tooling caches
+.turbo/
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.playwright-cli/
+test-results/
+playwright-report/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# logs & temp
+*.log
+npm-debug.log*
+tmp/
